@@ -1,0 +1,6 @@
+{
+  "name": "Hisab Slip",
+  "description": "Piece-rate wage calculator for multiple paise/rupee item rates, multi-day work tracking, and an Excel-style Pay Slip with CSV and PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
